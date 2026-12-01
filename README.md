@@ -1,100 +1,125 @@
 # Sunil Subramaniam Sreedhar
 
-### Senior Data Analyst · Business Intelligence Specialist . Data Scientist
+### AI/ML Engineer · LLM applications, RAG & text-to-SQL · Python · FastAPI · SQL
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/sunil-subramaniam-sreedhar)
 [![Email](https://img.shields.io/badge/Email-sunil.subramaniam.s%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:sunil.subramaniam.s@gmail.com)
-[![Location](https://img.shields.io/badge/📍%20Chennai-India-555555?style=flat)](https://www.google.com/maps/place/Dortmund)
-[![Availability](https://img.shields.io/badge/Status-Open%20to%20work-brightgreen?style=flat)](https://linkedin.com/in/sunil-subramaniam-sreedhar)
+![Location](https://img.shields.io/badge/Location-Chennai%2C%20India-555555?style=flat)
+![Availability](https://img.shields.io/badge/Status-Available%20immediately-brightgreen?style=flat)
 
 ---
 
 ## About me
 
-I'm a Senior Data Analyst and BI Specialist with **4+ years of experience** turning complex data into decisions. Most recently, I led the Business Intelligence function at **Tamil Nadu e-Governance Agency (TNeGA)** — the state digital authority for Tamil Nadu, India (~80 million citizens) — where I owned **500+ Power BI dashboards** across 35 government ministries and led a **40-person cross-functional team**.
+I build LLM applications on top of real data: agentic text-to-SQL, retrieval over documents,
+and APIs that handle personal data safely. Each project comes with tests, CI and an evaluation
+set, so the results can be checked rather than taken on trust.
 
-Actively seeking **Senior Data Analyst, BI Developer, Data Scientist or Power BI Lead** roles. I speak English (fluent), German (sehr gut) and Tamil (native).
+Before this I spent 5+ years in data engineering and BI. At the **Tamil Nadu e-Governance Agency
+(TNeGA)** I led technical delivery of the **Chief Minister's Dashboard**: 500+ Power BI dashboards
+across 35 state departments, a 40-person cross-functional team, and regular work with senior
+IAS/IPS officers.
 
----
-
-## What I bring
-
-| Capability | Detail |
-|-----------|--------|
-| 📊 Power BI & DAX | 500+ dashboards, Star Schema modelling, enterprise KPI frameworks |
-| 🗄️ SQL & ETL | SSIS pipelines, data quality management, warehouse design |
-| 🐍 Python | Pandas, NumPy, Matplotlib — EDA, ML pipelines, automation |
-| ⚙️ Power Platform | Power Automate (saved 25–40 hrs/month), Power Apps |
-| 🤖 Generative AI | LangChain, prompt engineering, AI in BI workflows (current focus) |
-| 🤝 Leadership | Technical lead for 40-person team across 35 departments |
-
----
-
-## Tech stack
-
-**BI & Analytics**
-
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
-
-**Data Engineering & Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-
-**Current upskilling (2025–2026)**
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
-![Generative AI](https://img.shields.io/badge/Generative%20AI-FF6F00?style=flat)
+Open to **AI/ML Engineer, AI Engineer and Senior Data/BI** roles. Based in Chennai, open to
+relocation. English (fluent), Tamil (native), German (intermediate).
 
 ---
 
 ## Featured projects
 
-### 🔍 Credit Card Fraud Detection Pipeline
-**Python · Apache Spark · Scikit-learn · Feature Engineering**
+### 🤖 [Text-to-SQL BI Copilot](https://github.com/Sunil12Subu/text-to-sql-bi-copilot)
+**LangGraph · Claude API · SQL Server · FastAPI · Streamlit · Docker · GitHub Actions**
 
-Scalable ML pipeline for fraud detection on large transaction datasets. Implemented classification models with anomaly detection using distributed computing. Built as part of the Executive PG Diploma in Data Science at IIIT Bangalore.
+Ask questions in plain English about Tamil Nadu crime statistics (2019-2023) and get the answer,
+the SQL, a chart and the caveats. Built end to end on official SCRB reports: PDF extraction,
+reconciliation checks against the reports' own totals, a Kimball star schema, and an agent with
+schema-aware retrieval, a SQL safety guard and a read-only database login.
+
+- 75-question execution-accuracy benchmark, including 25 questions written by an independent reviewer
+- 50/50 on the development set, 24/24 on the held-out set, 11/11 unanswerable questions correctly refused
+- Documented data-quality issues found in the published 2019-2020 reports
+
+### 🔐 [Citizen Registry API](https://github.com/Sunil12Subu/citizen-registry-api)
+**FastAPI · PostgreSQL 16 · SQLAlchemy 2.0 · Alembic · Docker · GitHub Actions**
+
+Reference REST API for citizen records in line with India's **DPDP Act 2023**: consent per
+purpose, data-principal rights (access, correction, erasure), a full audit trail with no personal
+data in the logs, and Aadhaar numbers stored only as a keyed hash (HMAC). Synthetic data only;
+design decisions recorded as ADRs.
+
+### 📊 [Manufacturing OEE Dashboard](https://github.com/Sunil12Subu/Manufacturing-OEE-Dashboard)
+**Power BI · DAX · Star schema**
+
+OEE tracking for a multi-shift plant: availability, performance and quality KPIs, six-big-losses
+Pareto, downtime drill-through and shift comparison, on a 10-table star schema.
+
+### 🚧 In progress
+
+- **Policy & Scheme Document Assistant (RAG)**: questions over public-scheme and policy documents,
+  answered with source citations
+- **Customer Support Automation Agent**: classifies support emails, drafts replies from a policy
+  knowledge base, and escalates to a human when unsure
 
 ---
 
-### 🚗 Automatic Number Plate Recognition — Master's Thesis
-**YOLOv8 · Python · OpenCV · Computer Vision**
+## Academic projects
 
-End-to-end CV pipeline from data preparation and annotation through model training and evaluation. Achieved real-time inference capability. Evaluated using Precision/Recall metrics. Thesis completed at Liverpool John Moores University (M.Sc. Data Science, Merit, 2023).
+- **Automatic Number Plate Recognition** (M.Sc. thesis, LJMU): YOLOv8 detection, OpenCV and OCR;
+  98.5% mAP@0.5 on the validation set
+- **Credit Card Fraud Detection** (capstone, IIIT Bangalore): PySpark pipeline with feature
+  engineering, classification and anomaly detection
 
----
-
-### 📈 IMDB Top-100 EDA
-**Python · Pandas · Matplotlib · Seaborn**
-
-Exploratory analysis of the top 100 rated films across the past decade — examining ratings patterns, actor influence, and voter behaviour.
-
-🔗 [View repo](https://github.com/Sunil12Subu/Analysis-on-IMDB-dataset)
+Earlier exploratory analyses: [IMDB Top 100](https://github.com/Sunil12Subu/Analysis-on-IMDB-dataset) ·
+[Bank telemarketing](https://github.com/Sunil12Subu/Case-study-on-Bank-Telemarketing) ·
+[Google Play Store](https://github.com/Sunil12Subu/Case-study-on-Google-play-store-) ·
+[Dress sales](https://github.com/Sunil12Subu/Case-study-on-Dress-sales)
 
 ---
 
-### 🏦 Bank Marketing Campaign Analysis
-**Python · Pandas · Seaborn · Classification**
+## Tech stack
 
-EDA on a telemarketing dataset to identify patterns predicting term deposit subscription — cleaning, visualisation, and feature insights for downstream ML modelling.
+**AI & LLMs**
 
-🔗 [View repo](https://github.com/Sunil12Subu/Case-study-on-Bank-Telemarketing)
+![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=flat&logo=anthropic&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+
+**Backend & data**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+
+**Engineering**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
+![uv](https://img.shields.io/badge/uv-DE5FE9?style=flat&logo=uv&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+**BI**
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
 
 ---
 
-## Certifications
+## Experience
 
-- 🏅 Microsoft Power BI Data Analyst (PL-300) — Jun 2023
-- 🏅 Microsoft Transact-SQL (DP-080) — Jun 2023
-- 🏅 Python Programming — Microsoft 55264-A — Jun 2023
-- 🏅 IBM Data Fundamentals — Jan 2026
-- 🏅 IBM Big Data Foundations Level 1 — Jan 2026
-- 🏅 Microsoft Power Platform — Mar 2026
-- 🏅 DeepLearning.AI / Andrew Ng — Apr 2026
+| Role | Organisation | Period |
+|------|--------------|--------|
+| Freelance AI Engineer | Self-employed, remote | Aug 2025 - present |
+| Senior BI Developer (Team Lead) | Tamil Nadu e-Governance Agency (TNeGA), Chennai | Jul 2023 - Jul 2025 |
+| Data Analyst | Tamil Nadu e-Governance Agency (TNeGA), Chennai | Jan 2022 - Jul 2023 |
+| Freelance Data Analyst | Manufacturing, logistics and SME clients | Apr 2020 - May 2021 |
 
 ---
 
@@ -102,20 +127,23 @@ EDA on a telemarketing dataset to identify patterns predicting term deposit subs
 
 | Degree | Institution | Year |
 |--------|-------------|------|
-| M.Sc. Data Science (Merit) | Liverpool John Moores University, UK | 2022–2023 |
-| Executive PG Diploma — Data Science & Engineering (Merit) | IIIT Bangalore, India | 2021–2022 |
-| M.Sc. Mechatronics (90 ECTS) | Universität Siegen, Germany | 2015–2020 |
-| B.E. Mechanical Engineering (Hons, Rank Holder) | Anna University, India | 2010–2014 |
+| M.Sc. Data Science (Merit) | Liverpool John Moores University, UK | 2023-2024 |
+| Executive PG Diploma, Data Science & Engineering (Merit) | IIIT Bangalore, India | 2021-2022 |
+| M.Sc. Mechatronics (90 ECTS) | Universität Siegen, Germany | 2015-2020 |
+| B.E. Mechanical Engineering (Hons, Rank Holder) | St. Joseph's College of Engineering, Anna University | 2010-2014 |
 
 ---
 
-## Let's connect
+## Certifications
 
-I'm immediately available for **Senior Data Analyst, BI Developer, or Power BI Lead** roles in Germany or the EU.
+- **AI:** Agentic AI, DeepLearning.AI (2026) · Introduction to Generative AI learning path, Google (2026)
+- **Microsoft:** Power BI Data Analyst (PL-300) · Querying Data with Transact-SQL (DP-080) · Programming in Python (55264-A)
+- **IBM:** Data Fundamentals (2026) · Big Data Foundations Level 1 (2026)
+- **Microsoft Power Platform** (2026)
+
+---
+
+## Contact
 
 - 📧 [sunil.subramaniam.s@gmail.com](mailto:sunil.subramaniam.s@gmail.com)
 - 💼 [linkedin.com/in/sunil-subramaniam-sreedhar](https://linkedin.com/in/sunil-subramaniam-sreedhar)
-- 📍 Open to relocation within India
-
-> 💡 Power BI dashboard architecture samples and SQL ETL scripts available on request — reach out directly.
-
