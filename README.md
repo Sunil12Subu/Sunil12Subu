@@ -39,6 +39,18 @@ schema-aware retrieval, a SQL safety guard and a read-only database login.
 - 50/50 on the development set, 24/24 on the held-out set, 11/11 unanswerable questions correctly refused
 - Documented data-quality issues found in the published 2019-2020 reports
 
+### 📜 [Policy & Scheme Document Assistant (RAG)](https://github.com/Sunil12Subu/policy-scheme-rag-assistant)
+**Claude API · BM25 + FAISS · cross-encoder · FastAPI · Streamlit · RAGAS · Docker · GitHub Actions**
+
+Answers citizens' questions about Tamil Nadu government schemes from six official 2026-27 policy
+notes (~1,100 pages), citing the document and page for every fact, and says so when the notes do
+not contain the answer. Hybrid retrieval chosen by benchmark, and every citation's quote is checked
+in code against its page, including a rule that catches changed rupee amounts.
+
+- Recall@5 0.93; 70/71 citation quotes verified on the cited page; 10/10 unanswerable questions refused
+- RAGAS faithfulness 0.97 and context precision 0.84 on a 41-question development set; held-out set in progress
+- Three prompt versions, each kept or dropped by evaluation, with a written review of every failure
+
 ### 🔐 [Citizen Registry API](https://github.com/Sunil12Subu/citizen-registry-api)
 **FastAPI · PostgreSQL 16 · SQLAlchemy 2.0 · Alembic · Docker · GitHub Actions**
 
@@ -55,10 +67,10 @@ Pareto, downtime drill-through and shift comparison, on a 10-table star schema.
 
 ### 🚧 In progress
 
-- **Policy & Scheme Document Assistant (RAG)**: questions over public-scheme and policy documents,
-  answered with source citations
 - **Customer Support Automation Agent**: classifies support emails, drafts replies from a policy
   knowledge base, and escalates to a human when unsure
+- **Fine-tuned open model for the RAG assistant**: QLoRA on Mistral-7B for cited answers and
+  refusals, compared with Claude on the same retrieved context
 
 ---
 
@@ -84,6 +96,8 @@ Earlier exploratory analyses: [IMDB Top 100](https://github.com/Sunil12Subu/Anal
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat&logo=meta&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
 
