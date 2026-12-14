@@ -1,6 +1,6 @@
 # Sunil Subramaniam Sreedhar
 
-### AI/ML Engineer · LLM applications, RAG & text-to-SQL · Python · FastAPI · SQL
+### AI/ML Engineer · LLM applications, RAG & Document AI · Python · FastAPI · PostgreSQL
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/sunil-subramaniam-sreedhar)
 [![Email](https://img.shields.io/badge/Email-sunil.subramaniam.s%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:sunil.subramaniam.s@gmail.com)
@@ -12,7 +12,7 @@
 ## About me
 
 I build LLM applications on top of real data: agentic text-to-SQL, retrieval over documents,
-and APIs that handle personal data safely. Each project comes with tests, CI and an evaluation
+document classification with self-hosted models, and APIs that handle personal data safely. Each project comes with tests, CI and an evaluation
 set, so the results can be checked rather than taken on trust.
 
 Before this I spent 5+ years in data engineering and BI. At the **Tamil Nadu e-Governance Agency
@@ -36,8 +36,24 @@ reconciliation checks against the reports' own totals, a Kimball star schema, an
 schema-aware retrieval, a SQL safety guard and a read-only database login.
 
 - 75-question execution-accuracy benchmark, including 25 questions written by an independent reviewer
-- 50/50 on the development set, 24/24 on the held-out set, 11/11 unanswerable questions correctly refused
+- 50/50 on the development set; 24/24 auto-scored on the held-out set, plus 1 reviewed by hand; 11/11 unanswerable questions correctly refused
 - Documented data-quality issues found in the published 2019-2020 reports
+
+### ⚖️ [CCMS Petition Classifier](https://github.com/Sunil12Subu/ccms-prototype)
+**Self-hosted LLM (qwen3:4b, Ollama) · RAG · scikit-learn · FastAPI · Docker · Google Cloud Run**
+
+Reads a High Court petition PDF as filed and decides who must answer it (State, Central or Private)
+and, for State cases, which of 38 Tamil Nadu departments must file the counter affidavit. A readable
+rulebook handles the clear cases, a self-hosted open-source LLM with retrieved precedents gives a
+second opinion on the hard ones, and code, not the model, decides what a person must check. Built as
+a technical assignment for a court case monitoring system, on a synthetic set of 1,500 petitions.
+
+- Rulebook + LLM + RAG routes 81.3% of petitions automatically at 98.1% accuracy, against 63.9% for the
+  rulebook alone, cutting the manual review queue from 36% to 19%
+- Evaluated with 5-fold cross-validation grouped by prayer template, after finding that a text classifier
+  fell from 95% to 75% on unseen templates and that file names leaked the label
+- Reported 170 petitions with conflicting labels for the team to resolve instead of overwriting them
+- No document leaves the deployment: PDFs are read in memory and the LLM runs inside the same container
 
 ### 📜 [Policy & Scheme Document Assistant (RAG)](https://github.com/Sunil12Subu/policy-scheme-rag-assistant)
 **Claude API · BM25 + FAISS · cross-encoder · FastAPI · Streamlit · RAGAS · Docker · GitHub Actions**
@@ -48,7 +64,7 @@ not contain the answer. Hybrid retrieval chosen by benchmark, and every citation
 in code against its page, including a rule that catches changed rupee amounts.
 
 - Recall@5 0.93; 70/71 citation quotes verified on the cited page; 10/10 unanswerable questions refused
-- RAGAS faithfulness 0.97 and context precision 0.84 on a 41-question development set; held-out set in progress
+- RAGAS faithfulness 0.965 and context precision 0.84 on a 41-question development set; held-out set in progress
 - Three prompt versions, each kept or dropped by evaluation, with a written review of every failure
 
 ### 🔐 [Citizen Registry API](https://github.com/Sunil12Subu/citizen-registry-api)
@@ -67,8 +83,9 @@ Pareto, downtime drill-through and shift comparison, on a 10-table star schema.
 
 ### 🚧 In progress
 
-- **Customer Support Automation Agent**: classifies support emails, drafts replies from a policy
-  knowledge base, and escalates to a human when unsure
+- **Customer Support Automation Agent** (built, piloted with a Chennai e-commerce seller; evaluation
+  in progress): classifies incoming support emails, drafts replies from a policy knowledge base with
+  Pydantic AI and Claude, and lets deterministic guardrails decide whether to send or escalate to a human
 - **Fine-tuned open model for the RAG assistant**: QLoRA on Mistral-7B for cited answers and
   refusals, compared with Claude on the same retrieved context
 
@@ -77,14 +94,9 @@ Pareto, downtime drill-through and shift comparison, on a 10-table star schema.
 ## Academic projects
 
 - **Automatic Number Plate Recognition** (M.Sc. thesis, LJMU): YOLOv8 detection, OpenCV and OCR;
-  98.5% mAP@0.5 on the validation set
+  98.5% mAP@0.5, 99.9% precision and 98.8% recall on the validation set
 - **Credit Card Fraud Detection** (capstone, IIIT Bangalore): PySpark pipeline with feature
   engineering, classification and anomaly detection
-
-Earlier exploratory analyses: [IMDB Top 100](https://github.com/Sunil12Subu/Analysis-on-IMDB-dataset) ·
-[Bank telemarketing](https://github.com/Sunil12Subu/Case-study-on-Bank-Telemarketing) ·
-[Google Play Store](https://github.com/Sunil12Subu/Case-study-on-Google-play-store-) ·
-[Dress sales](https://github.com/Sunil12Subu/Case-study-on-Dress-sales)
 
 ---
 
@@ -98,6 +110,7 @@ Earlier exploratory analyses: [IMDB Top 100](https://github.com/Sunil12Subu/Anal
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
 ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat&logo=meta&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
 
@@ -113,6 +126,7 @@ Earlier exploratory analyses: [IMDB Top 100](https://github.com/Sunil12Subu/Anal
 **Engineering**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Google Cloud Run](https://img.shields.io/badge/Cloud%20Run-4285F4?style=flat&logo=googlecloud&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
 ![uv](https://img.shields.io/badge/uv-DE5FE9?style=flat&logo=uv&logoColor=white)
@@ -122,7 +136,6 @@ Earlier exploratory analyses: [IMDB Top 100](https://github.com/Sunil12Subu/Anal
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
 
 ---
 
@@ -150,10 +163,8 @@ Earlier exploratory analyses: [IMDB Top 100](https://github.com/Sunil12Subu/Anal
 
 ## Certifications
 
-- **AI:** Agentic AI, DeepLearning.AI (2026) · Introduction to Generative AI learning path, Google (2026)
+- **AI:** Agentic AI, DeepLearning.AI (2026) · Introduction to Generative AI learning path · Google AI, Google (2026)
 - **Microsoft:** Power BI Data Analyst (PL-300) · Querying Data with Transact-SQL (DP-080) · Programming in Python (55264-A)
-- **IBM:** Data Fundamentals (2026) · Big Data Foundations Level 1 (2026)
-- **Microsoft Power Platform** (2026)
 
 ---
 
